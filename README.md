@@ -164,16 +164,16 @@ Get the latest build from the [Releases](https://github.com/RyanLRyou/octoffice/
 1. Download the PC `.exe` from Releases and run it.
 2. Windows may show a "Windows protected your PC" warning, because the app is not code-signed yet. Click "More info", then "Run anyway".
 3. On the first screen, click "Sign in" for each AI you want to use. Each company's official sign-in page opens. If a required AI tool is missing, the app shows you how to install it.
-4. The screen language follows your Windows language at first (Korean or English). You can change it in Settings › Screen language.
+4. The screen language follows your Windows language at first (Korean or English). You can change it in Settings › Display language.
 
 ## Phone app (optional)
 
 1. Download the `.apk` from Releases and install it on your phone. You may need to allow installing apps from unknown sources.
-2. In the PC app, go to Settings › Remote connection and click 「원격 연결 시작」 (Start remote connection).
-3. Pair in one of two ways. Some of these buttons are still shown in Korean on the English screen; the English meaning is in brackets.
-   - **QR:** Click 「휴대폰 QR로 연결」 (Connect phone with QR) and point your phone's camera at the QR code on the PC screen.
-   - **USB:** Connect the phone by USB, allow USB debugging, then click 「USB로 연결한 갤럭시에 초대 전달」 (Send invitation to the Galaxy phone connected by USB).
-4. Turn on 「어디서나 연결」 (Connect from anywhere) to connect even when the phone is not on the same Wi-Fi.
+2. In the PC app, go to Settings › Remote connection and click "Start remote connection".
+3. Pair in one of two ways.
+   - **QR:** Click "Connect with the phone QR" and point your phone's camera at the QR code on the PC screen.
+   - **USB:** Connect the phone by USB, allow USB debugging, then click "Send the invitation to the Galaxy connected by USB".
+4. Turn on "Connect from anywhere" to connect even when the phone is not on the same Wi-Fi.
 
 ## If you used an earlier preview (r169-273 or older)
 

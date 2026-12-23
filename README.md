@@ -17,7 +17,7 @@ Octoffice is a Windows PC app that lets you **arrange several AIs, such as Claud
 - **Your own structure:** Create department folders, place lead and staff chats inside them, and attach working chats under each staff chat. Build your team the way you would draw an org chart.
 - **The right AI for each seat:** Choose the AI that fits each chat's job, and switch it at any time.
 - **Leads hand out work:** A lead AI sends instructions to the chats below it. Each chat starts working right away, and its report comes back up automatically when it finishes. Work can be handed down several levels and to many chats at once.
-- **You decide what matters:** Instructions passed between AIs are not your approval. Uploads, sending, payments and deletions always ask you first.
+- **You decide what matters:** Instructions passed between AIs are not your approval. By default, the app asks you before uploads, sending, payments and deletions. How often it asks depends on the permission mode you choose and on anything you have set to "Always allow"; in "Ignore permissions" mode, most actions run without asking.
 - **Each seat keeps its own context:** Every chat has its own conversation history and working folder.
 - **One screen, plus your phone:** See at a glance who is working and who is waiting for approval, and check or approve from your phone.
 - **No app fee (preview):** Octoffice uses the subscriptions, credits or API keys you already have for each AI. There is nothing extra to pay for the app itself.

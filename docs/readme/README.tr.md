@@ -13,7 +13,7 @@ Octoffice; Claude, ChatGPT/Codex, Gemini ve DeepSeek gibi **birden çok yapay ze
 - **Kendi yapınız:** Departman klasörleri oluşturun, içlerine yönetici ve çalışan sohbetleri yerleştirin, her çalışan sohbetinin altına asıl işi yapan sohbetleri ekleyin. Ekibinizi bir organizasyon şeması çizer gibi kurun.
 - **Her göreve uygun yapay zekâ:** Her sohbet için işine uygun yapay zekâyı seçin ve istediğiniz zaman değiştirin.
 - **Yöneticiler işi dağıtır:** Yönetici yapay zekâ, altındaki sohbetlere talimat gönderir. Her sohbet hemen işe başlar ve bitirdiğinde raporu kendiliğinden yukarı iletilir. İş birkaç kademe aşağıya ve aynı anda birçok sohbete verilebilir.
-- **Önemli kararlar sizin:** Yapay zekâların birbirine verdiği talimatlar sizin onayınız sayılmaz. Yükleme, gönderme, ödeme ve silme işlemlerinde her zaman önce size sorulur.
+- **Önemli kararlar sizin:** Yapay zekâların birbirine verdiği talimatlar sizin onayınız sayılmaz. Varsayılan olarak uygulama yükleme, gönderme, ödeme ve silme işlemlerinden önce size sorar. Ne sıklıkta soracağı, seçtiğiniz izin moduna ve "Always allow" olarak ayarladıklarınıza bağlıdır; "Ignore permissions" modunda çoğu işlem sorulmadan çalışır.
 - **Her görev kendi bağlamını korur:** Her sohbetin kendi konuşma geçmişi ve çalışma klasörü vardır.
 - **Tek ekran, ayrıca telefonunuz:** Kimin çalıştığını, kimin onay beklediğini bir bakışta görün; telefonunuzdan da kontrol edip onaylayın.
 - **Uygulama ücreti yok (önizleme):** Octoffice, her yapay zekâ için zaten sahip olduğunuz abonelikleri, kredileri veya API anahtarlarını kullanır. Uygulama için ayrıca ödeme yapmazsınız.

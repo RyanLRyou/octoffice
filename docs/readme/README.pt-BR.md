@@ -13,7 +13,7 @@ O Octoffice é um aplicativo de PC para Windows que permite **organizar várias 
 - **Sua própria estrutura:** crie pastas de departamento, coloque nelas chats líderes e chats da equipe e adicione chats de execução abaixo de cada um. Monte sua equipe como quem desenha um organograma.
 - **A IA certa para cada função:** escolha a IA que combina com o trabalho de cada chat e troque quando quiser.
 - **Os líderes distribuem o trabalho:** uma IA líder envia instruções aos chats abaixo dela. Cada chat começa a trabalhar na hora, e o relatório sobe automaticamente quando termina. O trabalho pode descer vários níveis e ir para muitos chats ao mesmo tempo.
-- **Você decide o que importa:** instruções trocadas entre IAs não valem como sua aprovação. Uploads, envios, pagamentos e exclusões sempre são confirmados com você antes.
+- **Você decide o que importa:** instruções trocadas entre IAs não valem como sua aprovação. Por padrão, o app pergunta a você antes de uploads, envios, pagamentos e exclusões. A frequência depende do modo de permissão escolhido e do que você marcou como "Always allow"; no modo "Ignore permissions", a maioria das ações é executada sem perguntar.
 - **Cada função guarda seu contexto:** cada chat tem seu próprio histórico de conversa e sua pasta de trabalho.
 - **Uma só tela, e também o celular:** veja num relance quem está trabalhando e quem espera aprovação, e consulte ou aprove pelo celular.
 - **Sem custo pelo aplicativo (prévia):** o Octoffice usa as assinaturas, os créditos ou as chaves de API que você já tem em cada IA. Não há nada a mais para pagar pelo aplicativo.

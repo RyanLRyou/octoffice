@@ -13,7 +13,7 @@ Octoffice ist eine Windows-PC-App, mit der Sie **mehrere KIs wie Claude, ChatGPT
 - **Ihre eigene Struktur:** Legen Sie Abteilungsordner an, platzieren Sie darin Leitungs- und Mitarbeiter-Chats und fügen Sie darunter Chats für die eigentliche Arbeit hinzu. So bauen Sie Ihr Team auf wie ein Organigramm.
 - **Die passende KI für jede Aufgabe:** Wählen Sie für jeden Chat die KI, die zu seiner Arbeit passt, und wechseln Sie sie jederzeit.
 - **Die Leitung verteilt die Arbeit:** Eine leitende KI schickt Anweisungen an die Chats unter ihr. Jeder Chat beginnt sofort, und sein Bericht kommt nach Abschluss automatisch zurück. Aufgaben lassen sich über mehrere Ebenen und an viele Chats gleichzeitig weitergeben.
-- **Wichtiges entscheiden Sie:** Anweisungen zwischen KIs gelten nicht als Ihre Zustimmung. Vor Uploads, Versand, Zahlungen und Löschungen werden Sie immer gefragt.
+- **Wichtiges entscheiden Sie:** Anweisungen zwischen KIs gelten nicht als Ihre Zustimmung. Standardmäßig fragt die App Sie vor Uploads, Versand, Zahlungen und Löschungen. Wie oft sie fragt, hängt vom gewählten Berechtigungsmodus und von Ihren Freigaben mit „Always allow“ ab; im Modus „Ignore permissions“ laufen die meisten Aktionen ohne Rückfrage.
 - **Jeder Chat behält seinen Kontext:** Jeder Chat hat einen eigenen Gesprächsverlauf und Arbeitsordner.
 - **Ein Bildschirm, und Ihr Handy:** Sie sehen auf einen Blick, wer arbeitet und wer auf eine Genehmigung wartet, und können auch am Handy nachsehen oder genehmigen.
 - **Keine App-Gebühr (Vorschau):** Octoffice nutzt die Abos, Guthaben oder API-Schlüssel, die Sie für die jeweilige KI bereits haben. Für die App selbst fallen keine zusätzlichen Kosten an.

@@ -65,7 +65,7 @@ Get the latest build from the [Releases](https://github.com/RyanLRyou/octoffice/
 1. Download the PC `.exe` from Releases and run it.
 2. Windows may show a "Windows protected your PC" warning, because the app is not code-signed yet. Click "More info", then "Run anyway".
 3. On the first screen, click "Sign in" for each AI you want to use. Each company's official sign-in page opens. If a required AI tool is missing, the app shows you how to install it.
-4. The screen language follows your Windows language at first (Korean or English). You can change it in Settings › Display language.
+4. The screen language follows your Windows language at first. The app is available in 12 languages (the same as this README). All except English and Korean are AI-translated drafts. You can change the language in Settings › Display language.
 
 ## Phone app (optional)
 

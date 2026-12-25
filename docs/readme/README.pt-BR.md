@@ -61,7 +61,7 @@ Baixe a versão mais recente na página de [Releases](https://github.com/RyanLRy
 1. Baixe o arquivo `.exe` para PC em Releases e execute-o.
 2. O Windows pode mostrar o aviso "O Windows protegeu o computador", porque o aplicativo ainda não tem assinatura de código. Clique em "Mais informações" e depois em "Executar assim mesmo".
 3. Na primeira tela, clique em "Sign in" em cada IA que quiser usar. A página oficial de login de cada empresa será aberta. Se faltar alguma ferramenta de IA necessária, o aplicativo mostra como instalar.
-4. Por enquanto, o aplicativo está disponível em inglês e coreano. No início ele segue o idioma do Windows; você pode mudar em Settings › Display language.
+4. O aplicativo está disponível em 12 idiomas (os mesmos deste README). Todos, exceto inglês e coreano, são rascunhos traduzidos por IA. No início ele segue o idioma do Windows; você pode mudar em Configurações › Idioma da tela (Settings › Display language).
 
 ## Aplicativo de celular (opcional)
 

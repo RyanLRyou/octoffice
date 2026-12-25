@@ -61,7 +61,7 @@ Die neueste Version finden Sie auf der Seite [Releases](https://github.com/RyanL
 1. Laden Sie die `.exe`-Datei für den PC von Releases herunter und starten Sie sie.
 2. Windows zeigt möglicherweise die Warnung „Der Computer wurde durch Windows geschützt“, weil die App noch keine Codesignatur hat. Klicken Sie auf „Weitere Informationen“ und dann auf „Trotzdem ausführen“.
 3. Klicken Sie auf dem ersten Bildschirm bei jeder gewünschten KI auf „Sign in“. Es öffnet sich die offizielle Anmeldeseite des jeweiligen Anbieters. Fehlt ein benötigtes KI-Werkzeug, zeigt die App, wie Sie es installieren.
-4. Die App gibt es derzeit auf Englisch und Koreanisch. Zunächst richtet sie sich nach der Windows-Sprache; ändern können Sie das unter Settings › Display language.
+4. Die App gibt es in 12 Sprachen (denselben wie diese README). Alle außer Englisch und Koreanisch sind KI-übersetzte Entwürfe. Zunächst richtet sie sich nach der Windows-Sprache; ändern können Sie das unter Einstellungen › Anzeigesprache (Settings › Display language).
 
 ## Handy-App (optional)
 

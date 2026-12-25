@@ -61,7 +61,7 @@ Octoffice 是一款 Windows PC 应用，可以**像安排公司部门一样编�
 1. 从下载页面下载 PC 版 `.exe` 文件并运行。
 2. 由于应用尚未进行代码签名，Windows 可能会显示“Windows 已保护你的电脑”警告。请点击“更多信息”，再点击“仍要运行”。
 3. 在第一个界面中，点击要使用的 AI 的 “Sign in”，会打开该公司的官方登录页面。如果缺少所需的 AI 工具，应用会引导你安装。
-4. 应用界面目前提供英语和韩语，初次启动时跟随 Windows 语言，可在 Settings › Display language 中更改。
+4. 应用界面提供 12 种语言（与本 README 相同）。除英语和韩语外，均为 AI 翻译的初稿。初次启动时跟随 Windows 语言，可在 设置 › 界面语言（Settings › Display language）中更改。
 
 ## 手机应用（可选）
 

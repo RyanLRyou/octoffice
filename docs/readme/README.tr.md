@@ -61,7 +61,7 @@ En son sürümü [Releases](https://github.com/RyanLRyou/octoffice/releases) say
 1. PC için `.exe` dosyasını Releases sayfasından indirip çalıştırın.
 2. Uygulamanın henüz kod imzası olmadığı için Windows "Windows kişisel bilgisayarınızı korudu" uyarısını gösterebilir. "Ek bilgi"ye, ardından "Yine de çalıştır"a tıklayın.
 3. İlk ekranda, kullanmak istediğiniz her yapay zekâ için "Sign in" düğmesine tıklayın. İlgili şirketin resmî oturum açma sayfası açılır. Gerekli bir yapay zekâ aracı eksikse uygulama nasıl kurulacağını gösterir.
-4. Uygulama şu anda İngilizce ve Korece kullanılabilir. Başlangıçta Windows dilini izler; Settings › Display language bölümünden değiştirebilirsiniz.
+4. Uygulama 12 dilde kullanılabilir (bu README ile aynı diller). İngilizce ve Korece dışındakiler yapay zekâ çevirisi taslaklardır. Başlangıçta Windows dilini izler; Ayarlar › Ekran dili (Settings › Display language) bölümünden değiştirebilirsiniz.
 
 ## Telefon uygulaması (isteğe bağlı)
 

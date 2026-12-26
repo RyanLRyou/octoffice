@@ -85,7 +85,7 @@ Get the latest build from the [Releases](https://github.com/RyanLRyou/octoffice/
 
 - Your conversations and settings are stored only on your PC (`%LOCALAPPDATA%\Octoffice`). They are not sent to the developer's servers.
 - With "Connect from anywhere" on, the phone connection may pass through a public relay server. The content is encrypted, so the relay cannot read it. Phone wake-up notifications send only a signal, with no conversation content.
-- The app does not read or copy the AI companies' credential files or tokens. Each company's official tool handles login.
+- Each AI company's official tool handles login. The app reads Claude Code's saved login only to check or use Claude usage-reset credits, sends it only to Anthropic, and does not store it. If you add extra accounts, their login files are kept in the app's data folder on your PC.
 - What you send to an AI is covered by that AI company's terms and privacy policy.
 
 ## Preview terms

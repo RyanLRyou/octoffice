@@ -81,7 +81,7 @@ Téléchargez la dernière version depuis la page [Releases](https://github.com/
 
 - Vos conversations et vos réglages sont enregistrés uniquement sur votre PC (`%LOCALAPPDATA%\Octoffice`). Ils ne sont pas envoyés aux serveurs du développeur.
 - Avec « Connect from anywhere », la connexion au téléphone peut passer par un serveur relais public. Le contenu est chiffré et le relais ne peut pas le lire. Les notifications qui réveillent le téléphone n'envoient qu'un signal, sans contenu de conversation.
-- L'application ne lit ni ne copie les fichiers d'identification ou les jetons des entreprises d'IA. La connexion est gérée par l'outil officiel de chaque entreprise.
+- La connexion est gérée par l'outil officiel de chaque entreprise d'IA. L'application lit les identifiants enregistrés par Claude Code uniquement pour consulter ou utiliser les crédits de réinitialisation de la limite d'utilisation de Claude, les envoie uniquement à Anthropic et ne les conserve pas. Si vous ajoutez des comptes, leurs fichiers de connexion sont conservés dans le dossier de données de l'application sur votre PC.
 - Ce que vous envoyez à une IA est soumis aux conditions et à la politique de confidentialité de l'entreprise concernée.
 
 ## Conditions de la préversion

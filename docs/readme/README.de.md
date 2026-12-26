@@ -81,7 +81,7 @@ Die neueste Version finden Sie auf der Seite [Releases](https://github.com/RyanL
 
 - Ihre Gespräche und Einstellungen werden nur auf Ihrem PC gespeichert (`%LOCALAPPDATA%\Octoffice`). Sie werden nicht an Server des Entwicklers gesendet.
 - Ist „Connect from anywhere“ eingeschaltet, kann die Handyverbindung über einen öffentlichen Relay-Server laufen. Der Inhalt ist verschlüsselt und für den Relay-Server nicht lesbar. Benachrichtigungen zum Aufwecken des Handys senden nur ein Signal ohne Gesprächsinhalte.
-- Die App liest oder kopiert keine Anmeldedateien oder Tokens der KI-Anbieter. Die Anmeldung übernimmt das offizielle Werkzeug des jeweiligen Anbieters.
+- Die Anmeldung übernimmt das offizielle Werkzeug des jeweiligen KI-Anbieters. Die App liest die gespeicherten Anmeldedaten von Claude Code nur, um Gutschriften zum Zurücksetzen des Claude-Nutzungslimits zu prüfen oder einzulösen, sendet sie nur an Anthropic und speichert sie nicht. Wenn Sie weitere Konten hinzufügen, liegen deren Anmeldedateien im Datenordner der App auf Ihrem PC.
 - Für das, was Sie an eine KI senden, gelten die Bedingungen und die Datenschutzerklärung des jeweiligen Anbieters.
 
 ## Bedingungen der Vorschau

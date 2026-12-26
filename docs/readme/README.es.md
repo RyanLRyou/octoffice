@@ -81,7 +81,7 @@ Descarga la versión más reciente desde la página de [Releases](https://github
 
 - Tus conversaciones y ajustes se guardan solo en tu PC (`%LOCALAPPDATA%\Octoffice`). No se envían a los servidores del desarrollador.
 - Con «Connect from anywhere» activado, la conexión con el teléfono puede pasar por un servidor de retransmisión público. El contenido va cifrado, por lo que ese servidor no puede leerlo. Las notificaciones que activan el teléfono solo envían una señal, sin contenido de las conversaciones.
-- La aplicación no lee ni copia los archivos de credenciales ni los tokens de las empresas de IA. El inicio de sesión lo gestiona la herramienta oficial de cada empresa.
+- El inicio de sesión lo gestiona la herramienta oficial de cada empresa de IA. La aplicación lee los datos de inicio de sesión guardados por Claude Code solo para consultar o usar los créditos de restablecimiento del límite de uso de Claude, los envía únicamente a Anthropic y no los almacena. Si añades más cuentas, sus archivos de inicio de sesión se guardan en la carpeta de datos de la aplicación en tu PC.
 - Lo que envías a una IA está sujeto a las condiciones y a la política de privacidad de esa empresa.
 
 ## Condiciones de la versión preliminar

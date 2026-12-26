@@ -81,7 +81,7 @@ En son sürümü [Releases](https://github.com/RyanLRyou/octoffice/releases) say
 
 - Konuşmalarınız ve ayarlarınız yalnızca bilgisayarınızda (`%LOCALAPPDATA%\Octoffice`) saklanır. Geliştiricinin sunucularına gönderilmez.
 - "Connect from anywhere" açıkken telefon bağlantısı herkese açık bir aktarma sunucusundan geçebilir. İçerik şifrelidir ve bu sunucu tarafından okunamaz. Telefonu uyandıran bildirimler konuşma içeriği olmadan yalnızca bir sinyal gönderir.
-- Uygulama, yapay zekâ şirketlerinin kimlik bilgisi dosyalarını veya belirteçlerini okumaz ve kopyalamaz. Oturum açma işlemini her şirketin resmî aracı yürütür.
+- Oturum açma işlemini her yapay zekâ şirketinin resmî aracı yürütür. Uygulama, Claude Code'un kayıtlı oturum bilgilerini yalnızca Claude kullanım sınırı sıfırlama haklarını kontrol etmek veya kullanmak için okur, yalnızca Anthropic'e gönderir ve saklamaz. Başka hesaplar eklerseniz bunların oturum dosyaları bilgisayarınızdaki uygulama veri klasöründe tutulur.
 - Bir yapay zekâya gönderdikleriniz, o şirketin koşullarına ve gizlilik politikasına tabidir.
 
 ## Önizleme koşulları

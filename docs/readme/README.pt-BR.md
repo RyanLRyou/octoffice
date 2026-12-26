@@ -81,7 +81,7 @@ Baixe a versão mais recente na página de [Releases](https://github.com/RyanLRy
 
 - Suas conversas e configurações ficam salvas apenas no seu PC (`%LOCALAPPDATA%\Octoffice`). Elas não são enviadas aos servidores do desenvolvedor.
 - Com "Connect from anywhere" ativado, a conexão com o celular pode passar por um servidor de retransmissão público. O conteúdo é criptografado, e esse servidor não consegue lê-lo. As notificações que ativam o celular enviam apenas um sinal, sem conteúdo das conversas.
-- O aplicativo não lê nem copia arquivos de credenciais ou tokens das empresas de IA. O login é feito pela ferramenta oficial de cada empresa.
+- O login é feito pela ferramenta oficial de cada empresa de IA. O aplicativo lê os dados de login salvos pelo Claude Code somente para consultar ou usar créditos de redefinição do limite de uso do Claude, envia esses dados apenas à Anthropic e não os armazena. Se você adicionar outras contas, os arquivos de login delas ficam na pasta de dados do aplicativo no seu PC.
 - O que você envia a uma IA está sujeito aos termos e à política de privacidade dessa empresa.
 
 ## Termos da prévia

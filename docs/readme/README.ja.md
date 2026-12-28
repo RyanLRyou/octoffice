@@ -66,7 +66,7 @@ Octoffice は、Claude、ChatGPT/Codex、Gemini、DeepSeek など複数の AI �
 ## スマホアプリ（任意）
 
 1. ダウンロードページから `.apk` ファイルをダウンロードし、スマホにインストールします。提供元不明のアプリのインストールを許可する必要がある場合があります。
-2. PC アプリで Settings › Remote connection を開き、「Start remote connection」を押します。
+2. PC アプリで Settings › Phone & other PCs を開き、「Start remote connection」を押します。
 3. 次のどちらかの方法でペアリングします。
    - **QR：** 「Connect with the phone QR」を押し、スマホのカメラを PC 画面の QR コードに向けます。
    - **USB：** スマホを USB で接続して USB デバッグを許可し、「Send the invitation to the Galaxy connected by USB」を押します。

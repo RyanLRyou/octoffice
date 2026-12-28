@@ -66,7 +66,7 @@ Descarga la versión más reciente desde la página de [Releases](https://github
 ## Aplicación móvil (opcional)
 
 1. Descarga el archivo `.apk` desde Releases e instálalo en el teléfono. Puede que tengas que permitir la instalación de aplicaciones de orígenes desconocidos.
-2. En la aplicación de PC, ve a Settings › Remote connection y haz clic en «Start remote connection».
+2. En la aplicación de PC, ve a Settings › Phone & other PCs y haz clic en «Start remote connection».
 3. Vincula el teléfono de una de estas dos formas.
    - **QR:** haz clic en «Connect with the phone QR» y apunta la cámara del teléfono al código QR de la pantalla del PC.
    - **USB:** conecta el teléfono por USB, permite la depuración USB y haz clic en «Send the invitation to the Galaxy connected by USB».

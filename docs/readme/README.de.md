@@ -66,7 +66,7 @@ Die neueste Version finden Sie auf der Seite [Releases](https://github.com/RyanL
 ## Handy-App (optional)
 
 1. Laden Sie die `.apk`-Datei von Releases herunter und installieren Sie sie auf dem Handy. Möglicherweise müssen Sie die Installation von Apps aus unbekannten Quellen erlauben.
-2. Öffnen Sie in der PC-App Settings › Remote connection und klicken Sie auf „Start remote connection“.
+2. Öffnen Sie in der PC-App Settings › Phone & other PCs und klicken Sie auf „Start remote connection“.
 3. Koppeln Sie das Handy auf eine der beiden Arten.
    - **QR:** Klicken Sie auf „Connect with the phone QR“ und richten Sie die Handykamera auf den QR-Code am PC-Bildschirm.
    - **USB:** Verbinden Sie das Handy per USB, erlauben Sie USB-Debugging und klicken Sie auf „Send the invitation to the Galaxy connected by USB“.

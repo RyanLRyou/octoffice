@@ -70,7 +70,7 @@ Get the latest build from the [Releases](https://github.com/RyanLRyou/octoffice/
 ## Phone app (optional)
 
 1. Download the `.apk` from Releases and install it on your phone. You may need to allow installing apps from unknown sources.
-2. In the PC app, go to Settings › Remote connection and click "Start remote connection".
+2. In the PC app, go to Settings › Phone & other PCs and click "Start remote connection".
 3. Pair in one of two ways.
    - **QR:** Click "Connect with the phone QR" and point your phone's camera at the QR code on the PC screen.
    - **USB:** Connect the phone by USB, allow USB debugging, then click "Send the invitation to the Galaxy connected by USB".

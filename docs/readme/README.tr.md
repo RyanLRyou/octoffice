@@ -66,7 +66,7 @@ En son sürümü [Releases](https://github.com/RyanLRyou/octoffice/releases) say
 ## Telefon uygulaması (isteğe bağlı)
 
 1. `.apk` dosyasını Releases sayfasından indirip telefonunuza kurun. Bilinmeyen kaynaklardan uygulama yüklemeye izin vermeniz gerekebilir.
-2. PC uygulamasında Settings › Remote connection bölümünü açıp "Start remote connection" düğmesine tıklayın.
+2. PC uygulamasında Settings › Phone & other PCs bölümünü açıp "Start remote connection" düğmesine tıklayın.
 3. Şu iki yoldan biriyle eşleştirin.
    - **QR:** "Connect with the phone QR" düğmesine tıklayın ve telefonunuzun kamerasını PC ekranındaki QR koduna tutun.
    - **USB:** Telefonu USB ile bağlayın, USB hata ayıklamasına izin verin ve "Send the invitation to the Galaxy connected by USB" düğmesine tıklayın.

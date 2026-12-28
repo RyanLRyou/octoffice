@@ -66,7 +66,7 @@ Octoffice 是一款 Windows PC 應用程式，可以**像安排公司部門一�
 ## 手機應用程式（選用）
 
 1. 從下載頁面下載 `.apk` 檔並安裝到手機。可能需要允許安裝未知來源的應用程式。
-2. 在 PC 應用程式中開啟 Settings › Remote connection，按下「Start remote connection」。
+2. 在 PC 應用程式中開啟 Settings › Phone & other PCs，按下「Start remote connection」。
 3. 用下列任一方式配對。
    - **QR 碼：** 按下「Connect with the phone QR」，用手機相機對準 PC 畫面上的 QR 碼。
    - **USB：** 用 USB 連接手機並允許 USB 偵錯，然後按下「Send the invitation to the Galaxy connected by USB」。

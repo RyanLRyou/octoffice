@@ -66,7 +66,7 @@ Octoffice — приложение для Windows, которое позволя
 ## Мобильное приложение (необязательно)
 
 1. Скачайте файл `.apk` со страницы Releases и установите его на телефон. Возможно, потребуется разрешить установку приложений из неизвестных источников.
-2. В приложении для ПК откройте Settings › Remote connection и нажмите «Start remote connection».
+2. В приложении для ПК откройте Settings › Phone & other PCs и нажмите «Start remote connection».
 3. Свяжите телефон одним из двух способов.
    - **QR:** нажмите «Connect with the phone QR» и наведите камеру телефона на QR-код на экране ПК.
    - **USB:** подключите телефон по USB, разрешите отладку по USB и нажмите «Send the invitation to the Galaxy connected by USB».
